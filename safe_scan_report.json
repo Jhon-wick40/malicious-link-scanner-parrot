@@ -1,0 +1,3264 @@
+[
+  {
+    "input_url": "http://example.com",
+    "final_url": "http://example.com/",
+    "status": 200,
+    "headers": {
+      "Accept-Ranges": "bytes",
+      "Content-Type": "text/html",
+      "ETag": "\"bc2473a18e003bdb249eba5ce893033f:1760028122.592274\"",
+      "Last-Modified": "Thu, 09 Oct 2025 16:42:02 GMT",
+      "Content-Length": "513",
+      "Cache-Control": "max-age=86000",
+      "Date": "Mon, 17 Nov 2025 18:06:26 GMT",
+      "Connection": "keep-alive"
+    },
+    "text": "<!doctype html><html lang=\"en\"><head><title>Example Domain</title><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><style>body{background:#eee;width:60vw;margin:15vh auto;font-family:system-ui,sans-serif}h1{font-size:1.5em}div{opacity:0.8}a:link,a:visited{color:#348}</style><body>",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 0.8
+  },
+  {
+    "input_url": "http://bit.ly/2Vb8r1u",
+    "final_url": "http://bit.ly/2Vb8r1u",
+    "status": 404,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Mon, 17 Nov 2025 18:06:26 GMT",
+      "Content-Type": "text/html",
+      "Content-Length": "5193",
+      "ETag": "\"67a295bc-1449\"",
+      "Via": "1.1 google"
+    },
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 1.3
+  },
+  {
+    "input_url": "https://paypal.com.fake-phish.com/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": true,
+      "note": "https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.6,
+    "error": "HTTPSConnectionPool(host='paypal.com.fake-phish.com', port=443): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x7f77c1187bd0>: Failed to resolve 'paypal.com.fake-phish.com' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://secure-login-alert-1.com/account",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='secure-login-alert-1.com', port=80): Max retries exceeded with url: /account (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c1187450>: Failed to resolve 'secure-login-alert-1.com' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://update-paypal-security-2.com/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='update-paypal-security-2.com', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c1197e90>: Failed to resolve 'update-paypal-security-2.com' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://verify-bank-info-3.net/secure",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='verify-bank-info-3.net', port=80): Max retries exceeded with url: /secure (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c119fd90>: Failed to resolve 'verify-bank-info-3.net' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://secure-access-update-4.org/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='secure-access-update-4.org', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c119d850>: Failed to resolve 'secure-access-update-4.org' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://account-recovery-center-5.com/auth",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='account-recovery-center-5.com', port=80): Max retries exceeded with url: /auth (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c1196850>: Failed to resolve 'account-recovery-center-5.com' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://billing-update-warning-6.net/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='billing-update-warning-6.net', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11a6750>: Failed to resolve 'billing-update-warning-6.net' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://password-reset-service-7.org/reset",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='password-reset-service-7.org', port=80): Max retries exceeded with url: /reset (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11875d0>: Failed to resolve 'password-reset-service-7.org' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://user-verification-check-8.com/verify",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='user-verification-check-8.com', port=80): Max retries exceeded with url: /verify (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c119d3d0>: Failed to resolve 'user-verification-check-8.com' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://secure-dashboard-login-9.net/auth",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='secure-dashboard-login-9.net', port=80): Max retries exceeded with url: /auth (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c119ded0>: Failed to resolve 'secure-dashboard-login-9.net' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://identity-check-system-10.org/verify",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='identity-check-system-10.org', port=80): Max retries exceeded with url: /verify (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11960d0>: Failed to resolve 'identity-check-system-10.org' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://secure-userpanel-alert-11.com/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='secure-userpanel-alert-11.com', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11a7510>: Failed to resolve 'secure-userpanel-alert-11.com' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://payment-review-security-12.net/update",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='payment-review-security-12.net', port=80): Max retries exceeded with url: /update (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c1184a90>: Failed to resolve 'payment-review-security-12.net' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://restricted-access-warning-13.org/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='restricted-access-warning-13.org', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c1197a90>: Failed to resolve 'restricted-access-warning-13.org' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://account-lock-restore-14.com/secure",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='account-lock-restore-14.com', port=80): Max retries exceeded with url: /secure (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c119d4d0>: Failed to resolve 'account-lock-restore-14.com' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://alert-user-auth-15.net/check",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='alert-user-auth-15.net', port=80): Max retries exceeded with url: /check (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11970d0>: Failed to resolve 'alert-user-auth-15.net' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://secure-verification-portal-16.com/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='secure-verification-portal-16.com', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11a5a50>: Failed to resolve 'secure-verification-portal-16.com' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://confirm-account-identity-17.org/verify",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='confirm-account-identity-17.org', port=80): Max retries exceeded with url: /verify (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11c0790>: Failed to resolve 'confirm-account-identity-17.org' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://security-check-alert-18.net/auth",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='security-check-alert-18.net', port=80): Max retries exceeded with url: /auth (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c1197550>: Failed to resolve 'security-check-alert-18.net' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://paypal-update-center-19.com/secure",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='paypal-update-center-19.com', port=80): Max retries exceeded with url: /secure (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11b5950>: Failed to resolve 'paypal-update-center-19.com' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://bank-alert-verification-20.org/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='bank-alert-verification-20.org', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11b6ad0>: Failed to resolve 'bank-alert-verification-20.org' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://secure-pay-update-21.net/verify",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='secure-pay-update-21.net', port=80): Max retries exceeded with url: /verify (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c1194dd0>: Failed to resolve 'secure-pay-update-21.net' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://reset-user-security-22.com/reset",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='reset-user-security-22.com', port=80): Max retries exceeded with url: /reset (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11cd950>: Failed to resolve 'reset-user-security-22.com' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://auth-warning-center-23.org/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='auth-warning-center-23.org', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11c3a90>: Failed to resolve 'auth-warning-center-23.org' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://check-user-info-24.net/verify",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='check-user-info-24.net', port=80): Max retries exceeded with url: /verify (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11b7450>: Failed to resolve 'check-user-info-24.net' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://security-review-panel-25.com/auth",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='security-review-panel-25.com', port=80): Max retries exceeded with url: /auth (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11a4f50>: Failed to resolve 'security-review-panel-25.com' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://login-alert-service-26.org/secure",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='login-alert-service-26.org', port=80): Max retries exceeded with url: /secure (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11b6850>: Failed to resolve 'login-alert-service-26.org' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://verify-session-alert-27.net/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='verify-session-alert-27.net', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11c3250>: Failed to resolve 'verify-session-alert-27.net' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://payment-secure-update-28.com/auth",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='payment-secure-update-28.com', port=80): Max retries exceeded with url: /auth (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11c3e50>: Failed to resolve 'payment-secure-update-28.com' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://account-review-warning-29.org/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='account-review-warning-29.org', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11a41d0>: Failed to resolve 'account-review-warning-29.org' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://identity-reconfirm-alert-30.net/secure",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='identity-reconfirm-alert-30.net', port=80): Max retries exceeded with url: /secure (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c119c550>: Failed to resolve 'identity-reconfirm-alert-30.net' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://secure-billing-check-31.com/verify",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='secure-billing-check-31.com', port=80): Max retries exceeded with url: /verify (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11b5890>: Failed to resolve 'secure-billing-check-31.com' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://auth-needed-center-32.org/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='auth-needed-center-32.org', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c119d550>: Failed to resolve 'auth-needed-center-32.org' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://update-required-panel-33.net/auth",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='update-required-panel-33.net', port=80): Max retries exceeded with url: /auth (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11c33d0>: Failed to resolve 'update-required-panel-33.net' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://locked-session-warning-34.com/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='locked-session-warning-34.com', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11c2f10>: Failed to resolve 'locked-session-warning-34.com' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://user-info-sync-35.org/verify",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='user-info-sync-35.org', port=80): Max retries exceeded with url: /verify (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11a4510>: Failed to resolve 'user-info-sync-35.org' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://alert-authentication-36.net/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='alert-authentication-36.net', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11942d0>: Failed to resolve 'alert-authentication-36.net' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://secure-check-access-37.org/auth",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='secure-check-access-37.org', port=80): Max retries exceeded with url: /auth (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11b6b50>: Failed to resolve 'secure-check-access-37.org' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://security-dashboard-lock-38.com/secure",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='security-dashboard-lock-38.com', port=80): Max retries exceeded with url: /secure (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c119dfd0>: Failed to resolve 'security-dashboard-lock-38.com' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://profile-recheck-alert-39.net/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='profile-recheck-alert-39.net', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c1186b10>: Failed to resolve 'profile-recheck-alert-39.net' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://secure-info-verify-40.org/verify",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='secure-info-verify-40.org', port=80): Max retries exceeded with url: /verify (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c1194610>: Failed to resolve 'secure-info-verify-40.org' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://paypal-security-check-41.com/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='paypal-security-check-41.com', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11cea10>: Failed to resolve 'paypal-security-check-41.com' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://banking-info-update-42.net/auth",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='banking-info-update-42.net', port=80): Max retries exceeded with url: /auth (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11b5710>: Failed to resolve 'banking-info-update-42.net' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://account-status-review-43.org/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='account-status-review-43.org', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11a4cd0>: Failed to resolve 'account-status-review-43.org' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://urgent-login-alert-44.com/secure",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='urgent-login-alert-44.com', port=80): Max retries exceeded with url: /secure (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11bd550>: Failed to resolve 'urgent-login-alert-44.com' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://session-verify-center-45.net/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='session-verify-center-45.net', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11a6b90>: Failed to resolve 'session-verify-center-45.net' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://identity-update-panel-46.org/auth",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='identity-update-panel-46.org', port=80): Max retries exceeded with url: /auth (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11b6750>: Failed to resolve 'identity-update-panel-46.org' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://secure-payment-alert-47.com/verify",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='secure-payment-alert-47.com', port=80): Max retries exceeded with url: /verify (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11bfe50>: Failed to resolve 'secure-payment-alert-47.com' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://critical-account-check-48.net/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='critical-account-check-48.net', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11b6dd0>: Failed to resolve 'critical-account-check-48.net' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://secure-access-reset-49.org/reset",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='secure-access-reset-49.org', port=80): Max retries exceeded with url: /reset (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11bd090>: Failed to resolve 'secure-access-reset-49.org' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://billing-security-warning-50.com/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='billing-security-warning-50.com', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11ea750>: Failed to resolve 'billing-security-warning-50.com' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://account-check-notice-51.net/auth",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='account-check-notice-51.net', port=80): Max retries exceeded with url: /auth (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11b5e90>: Failed to resolve 'account-check-notice-51.net' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://urgent-authentication-52.org/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='urgent-authentication-52.org', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11eacd0>: Failed to resolve 'urgent-authentication-52.org' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://secure-login-panel-53.com/verify",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='secure-login-panel-53.com', port=80): Max retries exceeded with url: /verify (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11cea10>: Failed to resolve 'secure-login-panel-53.com' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://user-profile-alert-54.net/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='user-profile-alert-54.net', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c119ebd0>: Failed to resolve 'user-profile-alert-54.net' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://verify-info-center-55.org/auth",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='verify-info-center-55.org', port=80): Max retries exceeded with url: /auth (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c1185690>: Failed to resolve 'verify-info-center-55.org' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://restricted-account-alert-56.com/secure",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='restricted-account-alert-56.com', port=80): Max retries exceeded with url: /secure (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11e8d90>: Failed to resolve 'restricted-account-alert-56.com' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://payment-update-system-57.net/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='payment-update-system-57.net', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11bd490>: Failed to resolve 'payment-update-system-57.net' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://login-check-portal-58.org/verify",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='login-check-portal-58.org', port=80): Max retries exceeded with url: /verify (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11ceb50>: Failed to resolve 'login-check-portal-58.org' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://secure-warning-alert-59.com/auth",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='secure-warning-alert-59.com', port=80): Max retries exceeded with url: /auth (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11be750>: Failed to resolve 'secure-warning-alert-59.com' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://identity-login-panel-60.net/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='identity-login-panel-60.net', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11e8e50>: Failed to resolve 'identity-login-panel-60.net' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://auth-session-check-61.org/auth",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='auth-session-check-61.org', port=80): Max retries exceeded with url: /auth (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c1186490>: Failed to resolve 'auth-session-check-61.org' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://secure-critical-update-62.com/update",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='secure-critical-update-62.com', port=80): Max retries exceeded with url: /update (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11e9cd0>: Failed to resolve 'secure-critical-update-62.com' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://payment-check-warning-63.net/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='payment-check-warning-63.net', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c1187e90>: Failed to resolve 'payment-check-warning-63.net' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://account-reset-security-64.org/reset",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='account-reset-security-64.org', port=80): Max retries exceeded with url: /reset (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11bef50>: Failed to resolve 'account-reset-security-64.org' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://urgent-verification-center-65.com/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='urgent-verification-center-65.com', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11ebe90>: Failed to resolve 'urgent-verification-center-65.com' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://secure-auth-user-66.net/verify",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='secure-auth-user-66.net', port=80): Max retries exceeded with url: /verify (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11cfc10>: Failed to resolve 'secure-auth-user-66.net' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://identity-panel-check-67.org/auth",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='identity-panel-check-67.org', port=80): Max retries exceeded with url: /auth (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11e9310>: Failed to resolve 'identity-panel-check-67.org' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://banking-check-update-68.com/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='banking-check-update-68.com', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11858d0>: Failed to resolve 'banking-check-update-68.com' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://secure-data-verify-69.net/auth",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='secure-data-verify-69.net', port=80): Max retries exceeded with url: /auth (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c1195bd0>: Failed to resolve 'secure-data-verify-69.net' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://alert-login-system-70.org/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='alert-login-system-70.org', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11bc5d0>: Failed to resolve 'alert-login-system-70.org' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://security-auth-check-71.com/secure",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='security-auth-check-71.com', port=80): Max retries exceeded with url: /secure (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c1197a50>: Failed to resolve 'security-auth-check-71.com' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://account-update-warning-72.net/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='account-update-warning-72.net', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c119c510>: Failed to resolve 'account-update-warning-72.net' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://user-status-review-73.org/verify",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='user-status-review-73.org', port=80): Max retries exceeded with url: /verify (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11ebf10>: Failed to resolve 'user-status-review-73.org' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://secure-identity-panel-74.com/auth",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='secure-identity-panel-74.com', port=80): Max retries exceeded with url: /auth (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11b70d0>: Failed to resolve 'secure-identity-panel-74.com' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://account-refresh-warning-75.net/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='account-refresh-warning-75.net', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c119d450>: Failed to resolve 'account-refresh-warning-75.net' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://billing-check-alert-76.org/verify",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='billing-check-alert-76.org', port=80): Max retries exceeded with url: /verify (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c1186250>: Failed to resolve 'billing-check-alert-76.org' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://auth-review-system-77.com/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='auth-review-system-77.com', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c119c0d0>: Failed to resolve 'auth-review-system-77.com' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://critical-security-panel-78.net/secure",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='critical-security-panel-78.net', port=80): Max retries exceeded with url: /secure (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11ea650>: Failed to resolve 'critical-security-panel-78.net' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://account-verification-portal-79.org/verify",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='account-verification-portal-79.org', port=80): Max retries exceeded with url: /verify (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c1195050>: Failed to resolve 'account-verification-portal-79.org' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://identity-reset-center-80.com/reset",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='identity-reset-center-80.com', port=80): Max retries exceeded with url: /reset (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11c32d0>: Failed to resolve 'identity-reset-center-80.com' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://login-protection-alert-81.net/auth",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='login-protection-alert-81.net', port=80): Max retries exceeded with url: /auth (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11cc550>: Failed to resolve 'login-protection-alert-81.net' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://payment-lock-warning-82.org/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='payment-lock-warning-82.org', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c119dc90>: Failed to resolve 'payment-lock-warning-82.org' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://secure-refresh-update-83.com/update",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='secure-refresh-update-83.com', port=80): Max retries exceeded with url: /update (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11c3b10>: Failed to resolve 'secure-refresh-update-83.com' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://session-auth-check-84.net/verify",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='session-auth-check-84.net', port=80): Max retries exceeded with url: /verify (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11a4990>: Failed to resolve 'session-auth-check-84.net' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://billing-refresh-alert-85.org/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='billing-refresh-alert-85.org', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11b5010>: Failed to resolve 'billing-refresh-alert-85.org' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://account-health-security-86.com/auth",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='account-health-security-86.com', port=80): Max retries exceeded with url: /auth (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c0ff8e50>: Failed to resolve 'account-health-security-86.com' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://profile-auth-warning-87.net/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='profile-auth-warning-87.net', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c119c0d0>: Failed to resolve 'profile-auth-warning-87.net' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://payment-security-review-88.org/verify",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='payment-security-review-88.org', port=80): Max retries exceeded with url: /verify (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11cdcd0>: Failed to resolve 'payment-security-review-88.org' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://secure-access-panel-89.com/auth",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='secure-access-panel-89.com', port=80): Max retries exceeded with url: /auth (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c0ff8390>: Failed to resolve 'secure-access-panel-89.com' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://urgent-security-reset-90.net/reset",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='urgent-security-reset-90.net', port=80): Max retries exceeded with url: /reset (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11a7990>: Failed to resolve 'urgent-security-reset-90.net' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://identity-warning-panel-91.org/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='identity-warning-panel-91.org', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c119db90>: Failed to resolve 'identity-warning-panel-91.org' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://banking-panel-check-92.com/auth",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='banking-panel-check-92.com', port=80): Max retries exceeded with url: /auth (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c119c510>: Failed to resolve 'banking-panel-check-92.com' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://login-review-center-93.net/verify",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='login-review-center-93.net', port=80): Max retries exceeded with url: /verify (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11a5050>: Failed to resolve 'login-review-center-93.net' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://secure-protect-update-94.org/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='secure-protect-update-94.org', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c1194350>: Failed to resolve 'secure-protect-update-94.org' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://payment-auth-alert-95.com/verify",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='payment-auth-alert-95.com', port=80): Max retries exceeded with url: /verify (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11c3f90>: Failed to resolve 'payment-auth-alert-95.com' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://session-warning-update-96.net/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='session-warning-update-96.net', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11b4fd0>: Failed to resolve 'session-warning-update-96.net' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://critical-login-check-97.org/auth",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='critical-login-check-97.org', port=80): Max retries exceeded with url: /auth (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c119c6d0>: Failed to resolve 'critical-login-check-97.org' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://account-session-verify-98.com/secure",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='account-session-verify-98.com', port=80): Max retries exceeded with url: /secure (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c119ef50>: Failed to resolve 'account-session-verify-98.com' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://secure-data-panel-99.net/verify",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='secure-data-panel-99.net', port=80): Max retries exceeded with url: /verify (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c1562d10>: Failed to resolve 'secure-data-panel-99.net' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://urgent-billing-alert-100.org/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='urgent-billing-alert-100.org', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11bfa10>: Failed to resolve 'urgent-billing-alert-100.org' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://update-pay-warning-101.com/auth",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='update-pay-warning-101.com', port=80): Max retries exceeded with url: /auth (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11b5b10>: Failed to resolve 'update-pay-warning-101.com' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://secure-info-refresh-102.net/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='secure-info-refresh-102.net', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11c0510>: Failed to resolve 'secure-info-refresh-102.net' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://billing-lock-verify-103.org/verify",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='billing-lock-verify-103.org', port=80): Max retries exceeded with url: /verify (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11be490>: Failed to resolve 'billing-lock-verify-103.org' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://secure-identity-refresh-104.com/auth",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='secure-identity-refresh-104.com', port=80): Max retries exceeded with url: /auth (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11a4350>: Failed to resolve 'secure-identity-refresh-104.com' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://reset-user-alert-105.net/reset",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='reset-user-alert-105.net', port=80): Max retries exceeded with url: /reset (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11bda10>: Failed to resolve 'reset-user-alert-105.net' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://auth-protection-panel-106.org/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='auth-protection-panel-106.org', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c1195e50>: Failed to resolve 'auth-protection-panel-106.org' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://login-auth-warning-107.com/secure",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='login-auth-warning-107.com', port=80): Max retries exceeded with url: /secure (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11a5050>: Failed to resolve 'login-auth-warning-107.com' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://secure-review-update-108.net/verify",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='secure-review-update-108.net', port=80): Max retries exceeded with url: /verify (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c0ffb450>: Failed to resolve 'secure-review-update-108.net' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://payment-auth-service-109.org/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='payment-auth-service-109.org', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11c0f90>: Failed to resolve 'payment-auth-service-109.org' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://identity-check-warning-110.com/auth",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='identity-check-warning-110.com', port=80): Max retries exceeded with url: /auth (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c1187390>: Failed to resolve 'identity-check-warning-110.com' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://verify-payment-alert-111.net/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='verify-payment-alert-111.net', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c0ff9c10>: Failed to resolve 'verify-payment-alert-111.net' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://secure-warning-center-112.org/auth",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='secure-warning-center-112.org', port=80): Max retries exceeded with url: /auth (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11b7690>: Failed to resolve 'secure-warning-center-112.org' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://account-auth-refresh-113.com/verify",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='account-auth-refresh-113.com', port=80): Max retries exceeded with url: /verify (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11a4550>: Failed to resolve 'account-auth-refresh-113.com' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://login-critical-alert-114.net/secure",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='login-critical-alert-114.net', port=80): Max retries exceeded with url: /secure (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c1015ad0>: Failed to resolve 'login-critical-alert-114.net' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://access-reset-panel-115.org/reset",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='access-reset-panel-115.org', port=80): Max retries exceeded with url: /reset (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c1167a10>: Failed to resolve 'access-reset-panel-115.org' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://billing-identity-check-116.com/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='billing-identity-check-116.com', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11b4910>: Failed to resolve 'billing-identity-check-116.com' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://payment-review-stream-117.net/auth",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='payment-review-stream-117.net', port=80): Max retries exceeded with url: /auth (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c1014510>: Failed to resolve 'payment-review-stream-117.net' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://secure-session-center-118.org/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='secure-session-center-118.org', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11cfa90>: Failed to resolve 'secure-session-center-118.org' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://identity-panel-warning-119.com/verify",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='identity-panel-warning-119.com', port=80): Max retries exceeded with url: /verify (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c10160d0>: Failed to resolve 'identity-panel-warning-119.com' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://account-verify-refresh-120.net/auth",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='account-verify-refresh-120.net', port=80): Max retries exceeded with url: /auth (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c1562d10>: Failed to resolve 'account-verify-refresh-120.net' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://secure-login-center-121.org/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='secure-login-center-121.org', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11bf190>: Failed to resolve 'secure-login-center-121.org' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://warning-account-panel-122.com/auth",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='warning-account-panel-122.com', port=80): Max retries exceeded with url: /auth (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11c36d0>: Failed to resolve 'warning-account-panel-122.com' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://urgent-reset-access-123.net/reset",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='urgent-reset-access-123.net', port=80): Max retries exceeded with url: /reset (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c1014090>: Failed to resolve 'urgent-reset-access-123.net' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://auth-notification-panel-124.org/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='auth-notification-panel-124.org', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c0ff9750>: Failed to resolve 'auth-notification-panel-124.org' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://billing-protect-warning-125.com/verify",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='billing-protect-warning-125.com', port=80): Max retries exceeded with url: /verify (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11cdc50>: Failed to resolve 'billing-protect-warning-125.com' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://secure-protect-login-126.net/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='secure-protect-login-126.net', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11ea050>: Failed to resolve 'secure-protect-login-126.net' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://identity-auth-service-127.org/auth",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='identity-auth-service-127.org', port=80): Max retries exceeded with url: /auth (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c1017810>: Failed to resolve 'identity-auth-service-127.org' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://account-protect-check-128.com/secure",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='account-protect-check-128.com', port=80): Max retries exceeded with url: /secure (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11bdad0>: Failed to resolve 'account-protect-check-128.com' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://billing-auth-alert-129.net/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='billing-auth-alert-129.net', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c0ff9350>: Failed to resolve 'billing-auth-alert-129.net' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://secure-reset-update-130.org/reset",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='secure-reset-update-130.org', port=80): Max retries exceeded with url: /reset (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11bce50>: Failed to resolve 'secure-reset-update-130.org' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://payment-panel-check-131.com/auth",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='payment-panel-check-131.com', port=80): Max retries exceeded with url: /auth (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11ce1d0>: Failed to resolve 'payment-panel-check-131.com' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://account-warning-system-132.net/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='account-warning-system-132.net', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c0ffa110>: Failed to resolve 'account-warning-system-132.net' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://profile-verify-alert-133.org/auth",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='profile-verify-alert-133.org', port=80): Max retries exceeded with url: /auth (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c1196f10>: Failed to resolve 'profile-verify-alert-133.org' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://secure-user-warning-134.com/verify",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='secure-user-warning-134.com', port=80): Max retries exceeded with url: /verify (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c10175d0>: Failed to resolve 'secure-user-warning-134.com' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://data-auth-refresh-135.net/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='data-auth-refresh-135.net', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c1d86350>: Failed to resolve 'data-auth-refresh-135.net' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://urgent-access-check-136.org/auth",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='urgent-access-check-136.org', port=80): Max retries exceeded with url: /auth (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11cd790>: Failed to resolve 'urgent-access-check-136.org' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://login-security-update-137.com/secure",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='login-security-update-137.com', port=80): Max retries exceeded with url: /secure (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11cdc90>: Failed to resolve 'login-security-update-137.com' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://panel-auth-warning-138.net/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='panel-auth-warning-138.net', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c0ff90d0>: Failed to resolve 'panel-auth-warning-138.net' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://billing-data-check-139.org/verify",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='billing-data-check-139.org', port=80): Max retries exceeded with url: /verify (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11a7310>: Failed to resolve 'billing-data-check-139.org' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://secure-auth-panel-140.com/auth",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='secure-auth-panel-140.com', port=80): Max retries exceeded with url: /auth (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11b7fd0>: Failed to resolve 'secure-auth-panel-140.com' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://warning-update-center-141.net/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='warning-update-center-141.net', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11be690>: Failed to resolve 'warning-update-center-141.net' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://access-protection-panel-142.org/secure",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='access-protection-panel-142.org', port=80): Max retries exceeded with url: /secure (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c119f710>: Failed to resolve 'access-protection-panel-142.org' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://secure-identify-warning-143.com/verify",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='secure-identify-warning-143.com', port=80): Max retries exceeded with url: /verify (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c0ffa1d0>: Failed to resolve 'secure-identify-warning-143.com' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://billing-session-alert-144.net/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='billing-session-alert-144.net', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c10176d0>: Failed to resolve 'billing-session-alert-144.net' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://auth-data-update-145.org/auth",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='auth-data-update-145.org', port=80): Max retries exceeded with url: /auth (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c1017dd0>: Failed to resolve 'auth-data-update-145.org' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://session-protect-center-146.com/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='session-protect-center-146.com', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c0ff9890>: Failed to resolve 'session-protect-center-146.com' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://secure-session-refresh-147.net/update",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='secure-session-refresh-147.net', port=80): Max retries exceeded with url: /update (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c101bc90>: Failed to resolve 'secure-session-refresh-147.net' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://account-auth-warning-148.org/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='account-auth-warning-148.org', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c0ffa2d0>: Failed to resolve 'account-auth-warning-148.org' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://payment-secure-alert-149.com/verify",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='payment-secure-alert-149.com', port=80): Max retries exceeded with url: /verify (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11b4590>: Failed to resolve 'payment-secure-alert-149.com' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://login-warning-check-150.net/auth",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='login-warning-check-150.net', port=80): Max retries exceeded with url: /auth (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c1014710>: Failed to resolve 'login-warning-check-150.net' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://secure-verify-alert-151.org/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='secure-verify-alert-151.org', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c1194350>: Failed to resolve 'secure-verify-alert-151.org' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://account-reset-panel-152.com/reset",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='account-reset-panel-152.com', port=80): Max retries exceeded with url: /reset (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c0ffa550>: Failed to resolve 'account-reset-panel-152.com' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://payment-info-alert-153.net/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='payment-info-alert-153.net', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c1030450>: Failed to resolve 'payment-info-alert-153.net' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://auth-update-center-154.org/verify",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='auth-update-center-154.org', port=80): Max retries exceeded with url: /verify (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11a41d0>: Failed to resolve 'auth-update-center-154.org' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://billing-warning-panel-155.com/auth",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='billing-warning-panel-155.com', port=80): Max retries exceeded with url: /auth (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c1023850>: Failed to resolve 'billing-warning-panel-155.com' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://secure-review-check-156.net/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='secure-review-check-156.net', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c1022b10>: Failed to resolve 'secure-review-check-156.net' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://urgent-info-update-157.org/auth",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='urgent-info-update-157.org', port=80): Max retries exceeded with url: /auth (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c101afd0>: Failed to resolve 'urgent-info-update-157.org' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://identity-auth-warning-158.com/verify",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='identity-auth-warning-158.com', port=80): Max retries exceeded with url: /verify (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c119c250>: Failed to resolve 'identity-auth-warning-158.com' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://session-update-panel-159.net/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='session-update-panel-159.net', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c119c810>: Failed to resolve 'session-update-panel-159.net' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://secure-billing-refresh-160.org/auth",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='secure-billing-refresh-160.org', port=80): Max retries exceeded with url: /auth (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c1020310>: Failed to resolve 'secure-billing-refresh-160.org' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://account-warning-alert-161.com/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='account-warning-alert-161.com', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11b7a50>: Failed to resolve 'account-warning-alert-161.com' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://auth-data-check-162.net/verify",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='auth-data-check-162.net', port=80): Max retries exceeded with url: /verify (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c1023f50>: Failed to resolve 'auth-data-check-162.net' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://payment-auth-refresh-163.org/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='payment-auth-refresh-163.org', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c101ab50>: Failed to resolve 'payment-auth-refresh-163.org' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://session-warning-center-164.com/auth",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='session-warning-center-164.com', port=80): Max retries exceeded with url: /auth (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11c0090>: Failed to resolve 'session-warning-center-164.com' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://secure-update-portal-165.net/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='secure-update-portal-165.net', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c1018c10>: Failed to resolve 'secure-update-portal-165.net' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://billing-protection-166.org/verify",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='billing-protection-166.org', port=80): Max retries exceeded with url: /verify (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c1021b10>: Failed to resolve 'billing-protection-166.org' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://identity-refresh-alert-167.com/auth",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='identity-refresh-alert-167.com', port=80): Max retries exceeded with url: /auth (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11c2d50>: Failed to resolve 'identity-refresh-alert-167.com' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://secure-payment-warning-168.net/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='secure-payment-warning-168.net', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c119ed50>: Failed to resolve 'secure-payment-warning-168.net' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://auth-session-update-169.org/verify",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='auth-session-update-169.org', port=80): Max retries exceeded with url: /verify (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11c0590>: Failed to resolve 'auth-session-update-169.org' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://account-check-portal-170.com/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='account-check-portal-170.com', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c101a790>: Failed to resolve 'account-check-portal-170.com' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://warning-auth-refresh-171.net/auth",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='warning-auth-refresh-171.net', port=80): Max retries exceeded with url: /auth (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c119d810>: Failed to resolve 'warning-auth-refresh-171.net' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://payment-info-update-172.org/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='payment-info-update-172.org', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c1187690>: Failed to resolve 'payment-info-update-172.org' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://billing-data-refresh-173.com/secure",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='billing-data-refresh-173.com', port=80): Max retries exceeded with url: /secure (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c10215d0>: Failed to resolve 'billing-data-refresh-173.com' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://verify-auth-panel-174.net/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='verify-auth-panel-174.net', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11e94d0>: Failed to resolve 'verify-auth-panel-174.net' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://secure-warning-refresh-175.org/verify",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='secure-warning-refresh-175.org', port=80): Max retries exceeded with url: /verify (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11b5950>: Failed to resolve 'secure-warning-refresh-175.org' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://login-update-panel-176.com/auth",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='login-update-panel-176.com', port=80): Max retries exceeded with url: /auth (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c101b7d0>: Failed to resolve 'login-update-panel-176.com' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://identity-secure-check-177.net/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='identity-secure-check-177.net', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c119d5d0>: Failed to resolve 'identity-secure-check-177.net' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://account-review-center-178.org/auth",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='account-review-center-178.org', port=80): Max retries exceeded with url: /auth (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11bd190>: Failed to resolve 'account-review-center-178.org' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://session-protect-warning-179.com/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='session-protect-warning-179.com', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11a6050>: Failed to resolve 'session-protect-warning-179.com' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://payment-reset-alert-180.net/reset",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='payment-reset-alert-180.net', port=80): Max retries exceeded with url: /reset (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c10215d0>: Failed to resolve 'payment-reset-alert-180.net' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://secure-review-center-181.org/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='secure-review-center-181.org', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c10196d0>: Failed to resolve 'secure-review-center-181.org' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://urgent-session-check-182.com/auth",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='urgent-session-check-182.com', port=80): Max retries exceeded with url: /auth (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c119d190>: Failed to resolve 'urgent-session-check-182.com' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://billing-check-service-183.net/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='billing-check-service-183.net', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c14482d0>: Failed to resolve 'billing-check-service-183.net' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://secure-data-update-184.org/verify",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='secure-data-update-184.org', port=80): Max retries exceeded with url: /verify (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11beb90>: Failed to resolve 'secure-data-update-184.org' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://payment-warning-service-185.com/auth",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='payment-warning-service-185.com', port=80): Max retries exceeded with url: /auth (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c119edd0>: Failed to resolve 'payment-warning-service-185.com' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://auth-notice-center-186.net/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='auth-notice-center-186.net', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c1017d90>: Failed to resolve 'auth-notice-center-186.net' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://secure-identity-check-187.org/auth",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='secure-identity-check-187.org', port=80): Max retries exceeded with url: /auth (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c1186550>: Failed to resolve 'secure-identity-check-187.org' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://account-security-warning-188.com/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='account-security-warning-188.com', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11c0f90>: Failed to resolve 'account-security-warning-188.com' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://billing-access-alert-189.net/verify",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='billing-access-alert-189.net', port=80): Max retries exceeded with url: /verify (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11bd050>: Failed to resolve 'billing-access-alert-189.net' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://login-info-update-190.org/auth",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='login-info-update-190.org', port=80): Max retries exceeded with url: /auth (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c10169d0>: Failed to resolve 'login-info-update-190.org' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://secure-auth-check-191.com/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='secure-auth-check-191.com', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c0ffa2d0>: Failed to resolve 'secure-auth-check-191.com' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://session-identity-alert-192.net/verify",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='session-identity-alert-192.net', port=80): Max retries exceeded with url: /verify (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11cd6d0>: Failed to resolve 'session-identity-alert-192.net' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://secure-notice-panel-193.org/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='secure-notice-panel-193.org', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c0ff8450>: Failed to resolve 'secure-notice-panel-193.org' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://urgent-user-panel-194.com/auth",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='urgent-user-panel-194.com', port=80): Max retries exceeded with url: /auth (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11bf4d0>: Failed to resolve 'urgent-user-panel-194.com' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://billing-warning-update-195.net/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='billing-warning-update-195.net', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11cd9d0>: Failed to resolve 'billing-warning-update-195.net' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://secure-payment-refresh-196.org/verify",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='secure-payment-refresh-196.org', port=80): Max retries exceeded with url: /verify (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c1017e90>: Failed to resolve 'secure-payment-refresh-196.org' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://auth-reset-alert-197.com/reset",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='auth-reset-alert-197.com', port=80): Max retries exceeded with url: /reset (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11ccdd0>: Failed to resolve 'auth-reset-alert-197.com' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://secure-info-check-198.net/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='secure-info-check-198.net', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c0ffb910>: Failed to resolve 'secure-info-check-198.net' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://payment-protect-panel-199.org/auth",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 3.8,
+    "error": "HTTPConnectionPool(host='payment-protect-panel-199.org', port=80): Max retries exceeded with url: /auth (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c1015590>: Failed to resolve 'payment-protect-panel-199.org' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "input_url": "http://critical-login-refresh-200.com/login",
+    "final_url": null,
+    "status": null,
+    "headers": {},
+    "text": "",
+    "tls": {
+      "valid": false,
+      "note": "not https"
+    },
+    "issues": [],
+    "links_checked": 0,
+    "external_link_ratio": 0.0,
+    "risk_score": 5.8,
+    "error": "HTTPConnectionPool(host='critical-login-refresh-200.com', port=80): Max retries exceeded with url: /login (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x7f77c11ea2d0>: Failed to resolve 'critical-login-refresh-200.com' ([Errno -2] Name or service not known)\"))"
+  }
+]

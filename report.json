@@ -1,0 +1,1022 @@
+[
+  {
+    "url": "http://example.com",
+    "score": 0,
+    "label": "SAFE"
+  },
+  {
+    "url": "http://bit.ly/2Vb8r1u",
+    "score": 0,
+    "label": "SAFE"
+  },
+  {
+    "url": "https://paypal.com.fake-phish.com/login  ",
+    "score": 5,
+    "label": "SAFE"
+  },
+  {
+    "url": "http://secure-login-alert-1.com/account",
+    "score": 5,
+    "label": "SAFE"
+  },
+  {
+    "url": "http://update-paypal-security-2.com/login",
+    "score": 5,
+    "label": "SAFE"
+  },
+  {
+    "url": "http://verify-bank-info-3.net/secure",
+    "score": 5,
+    "label": "SAFE"
+  },
+  {
+    "url": "http://secure-access-update-4.org/login",
+    "score": 5,
+    "label": "SAFE"
+  },
+  {
+    "url": "http://account-recovery-center-5.com/auth",
+    "score": 5,
+    "label": "SAFE"
+  },
+  {
+    "url": "http://billing-update-warning-6.net/login",
+    "score": 5,
+    "label": "SAFE"
+  },
+  {
+    "url": "http://password-reset-service-7.org/reset",
+    "score": 2,
+    "label": "SAFE"
+  },
+  {
+    "url": "http://user-verification-check-8.com/verify",
+    "score": 5,
+    "label": "SAFE"
+  },
+  {
+    "url": "http://secure-dashboard-login-9.net/auth",
+    "score": 5,
+    "label": "SAFE"
+  },
+  {
+    "url": "http://identity-check-system-10.org/verify",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://secure-userpanel-alert-11.com/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://payment-review-security-12.net/update",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://restricted-access-warning-13.org/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://account-lock-restore-14.com/secure",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://alert-user-auth-15.net/check",
+    "score": 4,
+    "label": "SAFE"
+  },
+  {
+    "url": "http://secure-verification-portal-16.com/login",
+    "score": 9,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://confirm-account-identity-17.org/verify",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://security-check-alert-18.net/auth",
+    "score": 4,
+    "label": "SAFE"
+  },
+  {
+    "url": "http://paypal-update-center-19.com/secure",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://bank-alert-verification-20.org/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://secure-pay-update-21.net/verify",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://reset-user-security-22.com/reset",
+    "score": 4,
+    "label": "SAFE"
+  },
+  {
+    "url": "http://auth-warning-center-23.org/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://check-user-info-24.net/verify",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://security-review-panel-25.com/auth",
+    "score": 4,
+    "label": "SAFE"
+  },
+  {
+    "url": "http://login-alert-service-26.org/secure",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://verify-session-alert-27.net/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://payment-secure-update-28.com/auth",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://account-review-warning-29.org/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://identity-reconfirm-alert-30.net/secure",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://secure-billing-check-31.com/verify",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://auth-needed-center-32.org/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://update-required-panel-33.net/auth",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://locked-session-warning-34.com/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://user-info-sync-35.org/verify",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://alert-authentication-36.net/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://secure-check-access-37.org/auth",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://security-dashboard-lock-38.com/secure",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://profile-recheck-alert-39.net/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://secure-info-verify-40.org/verify",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://paypal-security-check-41.com/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://banking-info-update-42.net/auth",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://account-status-review-43.org/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://urgent-login-alert-44.com/secure",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://session-verify-center-45.net/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://identity-update-panel-46.org/auth",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://secure-payment-alert-47.com/verify",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://critical-account-check-48.net/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://secure-access-reset-49.org/reset",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://billing-security-warning-50.com/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://account-check-notice-51.net/auth",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://urgent-authentication-52.org/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://secure-login-panel-53.com/verify",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://user-profile-alert-54.net/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://verify-info-center-55.org/auth",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://restricted-account-alert-56.com/secure",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://payment-update-system-57.net/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://login-check-portal-58.org/verify",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://secure-warning-alert-59.com/auth",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://identity-login-panel-60.net/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://auth-session-check-61.org/auth",
+    "score": 4,
+    "label": "SAFE"
+  },
+  {
+    "url": "http://secure-critical-update-62.com/update",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://payment-check-warning-63.net/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://account-reset-security-64.org/reset",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://urgent-verification-center-65.com/login",
+    "score": 9,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://secure-auth-user-66.net/verify",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://identity-panel-check-67.org/auth",
+    "score": 4,
+    "label": "SAFE"
+  },
+  {
+    "url": "http://banking-check-update-68.com/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://secure-data-verify-69.net/auth",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://alert-login-system-70.org/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://security-auth-check-71.com/secure",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://account-update-warning-72.net/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://user-status-review-73.org/verify",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://secure-identity-panel-74.com/auth",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://account-refresh-warning-75.net/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://billing-check-alert-76.org/verify",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://auth-review-system-77.com/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://critical-security-panel-78.net/secure",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://account-verification-portal-79.org/verify",
+    "score": 9,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://identity-reset-center-80.com/reset",
+    "score": 4,
+    "label": "SAFE"
+  },
+  {
+    "url": "http://login-protection-alert-81.net/auth",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://payment-lock-warning-82.org/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://secure-refresh-update-83.com/update",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://session-auth-check-84.net/verify",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://billing-refresh-alert-85.org/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://account-health-security-86.com/auth",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://profile-auth-warning-87.net/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://payment-security-review-88.org/verify",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://secure-access-panel-89.com/auth",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://urgent-security-reset-90.net/reset",
+    "score": 4,
+    "label": "SAFE"
+  },
+  {
+    "url": "http://identity-warning-panel-91.org/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://banking-panel-check-92.com/auth",
+    "score": 4,
+    "label": "SAFE"
+  },
+  {
+    "url": "http://login-review-center-93.net/verify",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://secure-protect-update-94.org/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://payment-auth-alert-95.com/verify",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://session-warning-update-96.net/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://critical-login-check-97.org/auth",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://account-session-verify-98.com/secure",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://secure-data-panel-99.net/verify",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://urgent-billing-alert-100.org/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://update-pay-warning-101.com/auth",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://secure-info-refresh-102.net/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://billing-lock-verify-103.org/verify",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://secure-identity-refresh-104.com/auth",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://reset-user-alert-105.net/reset",
+    "score": 4,
+    "label": "SAFE"
+  },
+  {
+    "url": "http://auth-protection-panel-106.org/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://login-auth-warning-107.com/secure",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://secure-review-update-108.net/verify",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://payment-auth-service-109.org/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://identity-check-warning-110.com/auth",
+    "score": 4,
+    "label": "SAFE"
+  },
+  {
+    "url": "http://verify-payment-alert-111.net/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://secure-warning-center-112.org/auth",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://account-auth-refresh-113.com/verify",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://login-critical-alert-114.net/secure",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://access-reset-panel-115.org/reset",
+    "score": 4,
+    "label": "SAFE"
+  },
+  {
+    "url": "http://billing-identity-check-116.com/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://payment-review-stream-117.net/auth",
+    "score": 4,
+    "label": "SAFE"
+  },
+  {
+    "url": "http://secure-session-center-118.org/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://identity-panel-warning-119.com/verify",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://account-verify-refresh-120.net/auth",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://secure-login-center-121.org/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://warning-account-panel-122.com/auth",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://urgent-reset-access-123.net/reset",
+    "score": 4,
+    "label": "SAFE"
+  },
+  {
+    "url": "http://auth-notification-panel-124.org/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://billing-protect-warning-125.com/verify",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://secure-protect-login-126.net/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://identity-auth-service-127.org/auth",
+    "score": 4,
+    "label": "SAFE"
+  },
+  {
+    "url": "http://account-protect-check-128.com/secure",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://billing-auth-alert-129.net/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://secure-reset-update-130.org/reset",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://payment-panel-check-131.com/auth",
+    "score": 4,
+    "label": "SAFE"
+  },
+  {
+    "url": "http://account-warning-system-132.net/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://profile-verify-alert-133.org/auth",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://secure-user-warning-134.com/verify",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://data-auth-refresh-135.net/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://urgent-access-check-136.org/auth",
+    "score": 4,
+    "label": "SAFE"
+  },
+  {
+    "url": "http://login-security-update-137.com/secure",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://panel-auth-warning-138.net/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://billing-data-check-139.org/verify",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://secure-auth-panel-140.com/auth",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://warning-update-center-141.net/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://access-protection-panel-142.org/secure",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://secure-identify-warning-143.com/verify",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://billing-session-alert-144.net/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://auth-data-update-145.org/auth",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://session-protect-center-146.com/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://secure-session-refresh-147.net/update",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://account-auth-warning-148.org/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://payment-secure-alert-149.com/verify",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://login-warning-check-150.net/auth",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://secure-verify-alert-151.org/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://account-reset-panel-152.com/reset",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://payment-info-alert-153.net/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://auth-update-center-154.org/verify",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://billing-warning-panel-155.com/auth",
+    "score": 4,
+    "label": "SAFE"
+  },
+  {
+    "url": "http://secure-review-check-156.net/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://urgent-info-update-157.org/auth",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://identity-auth-warning-158.com/verify",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://session-update-panel-159.net/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://secure-billing-refresh-160.org/auth",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://account-warning-alert-161.com/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://auth-data-check-162.net/verify",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://payment-auth-refresh-163.org/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://session-warning-center-164.com/auth",
+    "score": 4,
+    "label": "SAFE"
+  },
+  {
+    "url": "http://secure-update-portal-165.net/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://billing-protection-166.org/verify",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://identity-refresh-alert-167.com/auth",
+    "score": 4,
+    "label": "SAFE"
+  },
+  {
+    "url": "http://secure-payment-warning-168.net/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://auth-session-update-169.org/verify",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://account-check-portal-170.com/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://warning-auth-refresh-171.net/auth",
+    "score": 4,
+    "label": "SAFE"
+  },
+  {
+    "url": "http://payment-info-update-172.org/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://billing-data-refresh-173.com/secure",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://verify-auth-panel-174.net/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://secure-warning-refresh-175.org/verify",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://login-update-panel-176.com/auth",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://identity-secure-check-177.net/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://account-review-center-178.org/auth",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://session-protect-warning-179.com/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://payment-reset-alert-180.net/reset",
+    "score": 4,
+    "label": "SAFE"
+  },
+  {
+    "url": "http://secure-review-center-181.org/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://urgent-session-check-182.com/auth",
+    "score": 4,
+    "label": "SAFE"
+  },
+  {
+    "url": "http://billing-check-service-183.net/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://secure-data-update-184.org/verify",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://payment-warning-service-185.com/auth",
+    "score": 4,
+    "label": "SAFE"
+  },
+  {
+    "url": "http://auth-notice-center-186.net/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://secure-identity-check-187.org/auth",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://account-security-warning-188.com/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://billing-access-alert-189.net/verify",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://login-info-update-190.org/auth",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://secure-auth-check-191.com/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://session-identity-alert-192.net/verify",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://secure-notice-panel-193.org/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://urgent-user-panel-194.com/auth",
+    "score": 4,
+    "label": "SAFE"
+  },
+  {
+    "url": "http://billing-warning-update-195.net/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://secure-payment-refresh-196.org/verify",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://auth-reset-alert-197.com/reset",
+    "score": 4,
+    "label": "SAFE"
+  },
+  {
+    "url": "http://secure-info-check-198.net/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "http://payment-protect-panel-199.org/auth",
+    "score": 4,
+    "label": "SAFE"
+  },
+  {
+    "url": "http://critical-login-refresh-200.com/login",
+    "score": 7,
+    "label": "MALICIOUS"
+  },
+  {
+    "url": "",
+    "score": 0,
+    "label": "SAFE"
+  }
+]
